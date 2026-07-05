@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Tema principal de la app -->
+    <style name="Theme.Parcial_SebastianGranoblesArdila"
+        parent="Theme.MaterialComponents.DayNight.NoActionBar">
+    </style>
+
+    <style name="RedDatePickerDialog" parent="Theme.MaterialComponents.Light.Dialog">
+
+        <item name="colorPrimary">#DC2626</item>
+        <item name="colorPrimaryDark">#DC2626</item>
+        <item name="colorAccent">#DC2626</item>
+
+    </style>
+</resources>
